@@ -1,5 +1,3 @@
-# Keybinds VSCode - SO
-
 Uno puede elegir los atajos que mas le gusten y le sean mas practicos. Esta es una guia para crearlos sin romper ningunos de los que ya existen en **VSCode**
 
 # Explicacion
