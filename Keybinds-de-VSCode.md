@@ -48,7 +48,7 @@ Si tenemos los modulos  **Server**,  **Cliente** y agregamos un atajo en cada mo
 | alt + shift + r + s | Run Server |
 | alt + shift + v + s | Valgrind Server |
 | alt + shift + b + c | Build Cliente |
-| alt + shift + b + c | Run Cliente |
+| alt + shift + r + c | Run Cliente |
 | alt + shift + v + c | Valgrind Cliente |
 
 Hay que tener en cuenta que dos modulos pueden tener la misma primer letra como **server** y **sergio**. Hay muchas soluciones para esto. Por ejemplo: invertir las teclas, ampliar la cantidad de letras que se usan para identificar los modulos con conflicto, cambiar el nombre del modulo, usar otra letra identificadora del modulo, etc.
